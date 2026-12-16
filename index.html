@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SENA | Pasaporte al Conocimiento – Formación virtual</title>
+<meta name="description" content="Tu próximo destino es el conocimiento. Elige tu área de formación virtual del SENA y activa tu pasaporte.">
+<meta name="theme-color" content="#1F2853">
+<link rel="icon" href="assets/logosena.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hombre.webp">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Filtro de tinta para los sellos -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="tinta" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="4" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.7 1.8" result="m"/>
+    <feComposite in="SourceGraphic" in2="m" operator="in"/>
+  </filter>
+</svg>
+
+<!-- Encabezado común a las dos ventanas -->
+<header class="top">
+  <a class="logo" href="https://www.sena.edu.co/" target="_blank" rel="noopener noreferrer" aria-label="SENA – Ir al sitio oficial (se abre en una pestaña nueva)"><img src="assets/logosena.jpeg" alt="SENA" width="835" height="835"></a>
+  <button type="button" class="menu-boton" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  <nav class="menu" id="menu" aria-label="Navegación principal">
+    <a href="#inicio" data-ir="1" class="activo" aria-current="page">INICIO</a>
+    <a href="#destinos" data-ir="2">DESTINOS</a>
+    <a href="#como-funciona" data-ir="3">CÓMO FUNCIONA</a>
+    <a href="#contactos" data-ir="4">CONTACTOS</a>
+    <a href="#preguntas" data-ir="5">PREGUNTAS FRECUENTES</a>
+  </nav>
+</header>
+
+<main id="escena">
+<!-- =================== VENTANA 1: PORTADA =================== -->
+<section id="pantalla-1" class="pantalla activa" aria-label="Portada">
+  <div class="banda-bandera" aria-hidden="true"></div>
+  <div class="mitad-azul" aria-hidden="true"></div>
+  <div class="sena-fondo" aria-hidden="true">SENA</div>
+
+  <canvas class="rastro" aria-hidden="true"></canvas>
+  <div class="avion-wrap" aria-hidden="true"><img class="avion avion-1" src="assets/avion.webp" alt="" width="1261" height="386"></div>
+
+  <div class="personajes">
+  <div class="hombre">
+    <img src="assets/hombre.webp" alt="Aprendiz sonriente mostrando su Pasaporte al Conocimiento del SENA" width="491" height="608">
+    <div class="zona-pasaporte" aria-hidden="true">
+      <span class="sello redondo azul"  data-t1="SENA · FORMACIÓN VIRTUAL" data-t2="DESTINO"></span>
+      <span class="sello redondo verde" data-t1="OPORTUNIDADES · SENA" data-t2="LISTO"></span>
+      <img class="sello s-orig" src="assets/sello-aprobado.webp" alt="" width="310" height="127">
+    </div>
+  </div>
+
+  <img class="mujer" src="assets/mujer.webp" alt="Aprendiz con su mochila y su pasaporte del SENA" width="491" height="788">
+  </div>
+
+  <div class="texto">
+    <div class="etiqueta-pasaporte"><span>Pasaporte al</span><b>CONOCIMIENTO</b><i class="franja"><u></u><u></u><u></u></i></div>
+    <div class="bloque-titulo">
+      <h1><span class="l1">Elige tu área y</span><span class="l2">Fortalece tus</span><span class="l3">Habilidades</span></h1>
+      <p class="cinta"><span>Formación Complementaria Virtual</span><b>2027</b></p>
+    </div>
+    <p class="sub">Explora nuevas oportunidades, adquiere conocimientos y prepárate para construir un futuro lleno de posibilidades con la formación virtual del SENA.</p>
+    <a href="#destinos" data-ir="2" class="btn-principal"><span>DESCUBRIR MIS DESTINOS</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="mini"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4.2l2.8 1.8M9.5 3h5"/></svg>Te toma menos de 2 minutos y define tu punto de partida.</p>
+  </div>
+</section>
+
+<!-- =================== VENTANA 2: DESTINOS =================== -->
+<section id="pantalla-2" class="pantalla" aria-label="Destinos de formación" aria-hidden="true" inert>
+  <div class="banda-bandera" aria-hidden="true"></div>
+  <canvas class="rastro" aria-hidden="true"></canvas>
+  <div class="avion-wrap" aria-hidden="true"><img class="avion avion-2" src="assets/avion.webp" alt="" width="1261" height="386"></div>
+
+  <div class="cabeza-2">
+    <h2 class="titulo-lineas"><span>Elige tu Destino</span><svg class="pin" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.200-7-11.5a7 7 0 0 1 14 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></h2>
+    <p class="cinta"><span>Formación Complementaria Virtual</span><b>2027</b></p>
+  </div>
+
+  <div class="tarjetas">
+    <article class="tarjeta" data-id="contabilidad">
+      <span class="icono"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="6" width="35" height="47" rx="4.5"/><rect x="15" y="12" width="23" height="9" rx="1.5"/><g fill="#FCD116" stroke="none"><rect x="15" y="28" width="6" height="5" rx="1"/><rect x="24" y="28" width="6" height="5" rx="1"/><rect x="33" y="28" width="6" height="5" rx="1"/><rect x="15" y="37" width="6" height="5" rx="1"/><rect x="24" y="37" width="6" height="5" rx="1"/><rect x="15" y="46" width="6" height="5" rx="1"/><rect x="24" y="46" width="6" height="5" rx="1"/></g><circle cx="45" cy="44" r="13.5" fill="#1F2853"/><text x="45" y="51" text-anchor="middle" font-size="19" font-weight="700" fill="#FCD116" stroke="none" font-family="Work Sans,Arial,sans-serif">$</text></svg></span>
+      <h3><button type="button" class="elegir" data-familia="contabilidad" aria-haspopup="dialog">Contabilidad y Finanzas</button></h3>
+      <i class="linea"></i>
+      <p>Si manejas un negocio, vendes o administras dinero y quieres que cada peso cuente, aquí descubrirás cómo organizar tus cuentas, controlar tus gastos y entender tus ganancias para tomar mejores decisiones y hacer crecer tus finanzas con seguridad.</p>
+      <span class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </article>
+    <article class="tarjeta" data-id="gestion">
+      <span class="icono"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="18" r="7.5"/><path d="M18 52v-3c0-8.5 6-14 14-14s14 5.5 14 14v3"/><circle cx="12" cy="25" r="5.5"/><path d="M3 50v-3c0-6.5 4-10.5 9.5-10.5"/><circle cx="52" cy="25" r="5.5"/><path d="M61 50v-3c0-6.5-4-10.5-9.5-10.5"/></svg></span>
+      <h3><button type="button" class="elegir" data-familia="gestion" aria-haspopup="dialog">Gestión Organizacional</button></h3>
+      <i class="linea"></i>
+      <p>Si quieres liderar equipos, atender clientes o hacer que el trabajo fluya mejor, aquí descubrirás cómo organizar actividades, fortalecer la comunicación y coordinar personas para convertir los retos del día a día en oportunidades de crecimiento y mejores resultados.</p>
+      <span class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </article>
+    <article class="tarjeta" data-id="mercadeo">
+      <span class="icono"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h8l6 29h28l5-17H15"/><circle cx="23" cy="49" r="3.5"/><circle cx="43" cy="49" r="3.5"/><circle cx="37" cy="23" r="11"/><ellipse cx="37" cy="23" rx="4.5" ry="11"/><path d="M26 23h22M28.5 16.5h17M28.5 29.5h17"/></svg></span>
+      <h3><button type="button" class="elegir" data-familia="mercadeo" aria-haspopup="dialog">Mercadeo y Logística</button></h3>
+      <i class="linea"></i>
+      <p>Si tienes un negocio, un emprendimiento o una gran idea, aprende a darla a conocer, atraer clientes, impulsar tus ventas y organizar tus entregas. Aquí descubrirás herramientas para conectar con más personas y llevar tus oportunidades comerciales mucho más lejos.</p>
+      <span class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </article>
+    <article class="tarjeta" data-id="sistemas">
+      <span class="icono"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="10" width="42" height="31" rx="3.5"/><rect x="16" y="15" width="32" height="21" rx="1.5"/><path d="M5 48h54l-4 7.5H9z"/><path d="M32 19.5l2.200 5.300 5.300 2.200-5.300 2.200L32 34.5l-2.200-5.300-5.300-2.200 5.300-2.200z" fill="#FCD116" stroke="none"/></svg></span>
+      <h3><button type="button" class="elegir" data-familia="sistemas" aria-haspopup="dialog">Sistemas + IA</button></h3>
+      <i class="linea"></i>
+      <p>Si quieres aprovechar mejor la tecnología en tu trabajo, estudio o negocio, aquí descubrirás cómo utilizar herramientas digitales e inteligencia artificial para organizar información, crear contenidos y realizar tus tareas con mayor facilidad, agilidad y confianza.</p>
+      <span class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </article>
+    <article class="tarjeta" data-id="salud">
+      <span class="icono"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 57S5 41 5 22.5a13.5 13.5 0 0 1 27-3 13.5 13.5 0 0 1 27 3C59 41 32 57 32 57z"/><path d="M11 33h12l5-11 7 21 6-14 3 4h9"/></svg></span>
+      <h3><button type="button" class="elegir" data-familia="salud" aria-haspopup="dialog">Salud</button></h3>
+      <i class="linea"></i>
+      <p>Si te interesa el bienestar de las personas y quieres marcar una diferencia en su vida, aquí desarrollarás conocimientos para promover el cuidado, prevenir riesgos y brindar una atención responsable, cercana y humana en diferentes entornos.</p>
+      <span class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </article>
+  </div>
+
+  <div class="sellos-2" aria-hidden="true">
+    <span class="sello redondo rojo"  data-t1="DESTINO APROBADO · SENA" data-t2="DESTINO"></span>
+    <span class="sello redondo azul"  data-t1="FORMACIÓN VIRTUAL · SENA" data-t2="FORMACIÓN"></span>
+  </div>
+
+  <footer class="pie-2">
+    <div class="certificados" aria-hidden="true"><img src="assets/certificados.webp" alt="" width="600" height="520" loading="lazy"></div>
+    <div class="mensaje-inferior">
+      <svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="10" width="40" height="48" rx="5"/><rect x="23" y="5" width="18" height="10" rx="3" fill="#1F2853"/><path d="M20 28l3 3 5-6M20 42l3 3 5-6M34 29h12M34 43h12"/></svg>
+      <p>Elige tu destino y completa tu perfilamiento en <b>Microsoft Forms</b> para ubicar en qué Nodo debes iniciar tu viaje según tu momento actual.</p>
+    </div>
+    <span class="sello redondo verde sello-pie" aria-hidden="true" data-t1="NUEVA OPORTUNIDAD · SENA" data-t2="OPORTUNIDAD"></span>
+  </footer>
+</section>
+
+<!-- =================== VENTANA 3: ¿CÓMO FUNCIONA? =================== -->
+<section id="pantalla-3" class="pantalla info" aria-label="¿Cómo funciona?" aria-hidden="true" inert>
+  <div class="banda-bandera" aria-hidden="true"></div>
+  <div class="cabeza-2">
+    <h2 class="titulo-lineas"><span>¿Cómo funciona?</span></h2>
+  </div>
+
+  <p class="intro">Esta estrategia nace para cambiar la forma en que aprendes. Te proponemos una <b>ruta completa de formación</b> con un objetivo claro: que domines los temas de un área de conocimiento. Avanzas paso a paso, según lo que sabes hoy, hasta convertirlo en una habilidad real en el área que elijas.</p>
+  <ol class="pasos">
+      <li class="paso"><span class="num">1</span><span class="icono"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 58S13 39 13 26a19 19 0 0 1 38 0c0 13-19 32-19 32z"/><circle cx="32" cy="26" r="7"/></svg></span><h3>Tu Destino</h3><i class="linea"></i><p>Es el área que más necesitas dominar hoy, ya sea para tu trabajo, tu negocio o tu día a día: Contabilidad y Finanzas, Gestión Organizacional, Mercadeo y Logística, Sistemas + IA o Salud.</p></li>
+      <li class="paso"><span class="num">2</span><span class="icono"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="10" width="40" height="48" rx="5"/><rect x="23" y="5" width="18" height="10" rx="3" fill="#1F2853"/><path d="M20 30l4 4 7-8M20 46l4 4 7-8M36 31h10M36 47h10"/></svg></span><h3>Check-in (Perfilamiento)</h3><i class="linea"></i><p>Un formulario corto, que toma menos de 2 minutos, para conocer tu punto de partida y tu conocimiento sobre el tema. Con él ubicamos en qué Nodo de Conocimiento te conviene empezar.</p></li>
+      <li class="paso"><span class="num">3</span><span class="icono"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="47" r="6"/><circle cx="32" cy="19" r="6"/><circle cx="51" cy="38" r="6"/><path d="M17 42l11-17M37 23l10 11M8 59h48" /><path d="M8 59h48" stroke-dasharray="3 5"/></svg></span><h3>Avanza por Nodos</h3><i class="linea"></i><p>Durante todo el recorrido cuentas con la orientación de instructores que te acompañan para resolver dudas, corregir el rumbo y asegurar que realmente apropies cada tema.</p></li>
+      <li class="paso"><span class="num">4</span><span class="icono"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="12" width="46" height="42" rx="5"/><path d="M9 25h46M21 6v10M43 6v10M22 40l7 7 14-15"/></svg></span><h3>Registro y contacto</h3><i class="linea"></i><p>Quedas registrado en tu área de conocimiento. En el mes de enero, los instructores te contactarán por los medios que dejaste para iniciar tu proceso formativo.</p></li>
+  </ol>
+  <footer class="pie-info">
+    <p class="pie-msg"><b>No importa si arrancas desde cero o si ya tienes experiencia.</b> Esta ruta se adapta a tu punto de partida.</p>
+    <a href="#destinos" data-ir="2" class="btn-principal"><span>ELEGIR MI DESTINO</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </footer>
+</section>
+
+<!-- =================== VENTANA 4: CONTACTOS =================== -->
+<section id="pantalla-4" class="pantalla info" aria-label="Contactos" aria-hidden="true" inert>
+  <div class="banda-bandera" aria-hidden="true"></div>
+  <div class="cabeza-2">
+    <h2 class="titulo-lineas"><span>Contactos</span></h2>
+  </div>
+
+  <p class="intro">Si no sabes qué área elegir o necesitas orientación para iniciar tu ruta de formación, <b>aquí te acompañamos paso a paso.</b></p>
+  <div class="cols-contacto">
+    <div class="bloque">
+      <h3 class="sub-titulo">Canales de atención y orientación</h3>
+      <article class="ficha"><span class="icono"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="14" width="52" height="38" rx="5"/><path d="M8 18l24 19 24-19"/></svg></span><div><h4>Correo de contacto</h4><a class="enlace" href="mailto:academicaespeciales@sena.edu.co">academicaespeciales@sena.edu.co</a><p>Escríbenos si tienes inquietudes sobre las áreas disponibles, el proceso de registro o la ruta de formación.</p></div></article>
+      <article class="ficha"><span class="icono"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 58S13 39 13 26a19 19 0 0 1 38 0c0 13-19 32-19 32z"/><circle cx="32" cy="26" r="7"/></svg></span><div><h4>Punto de atención presencial</h4><p class="dato">Calle 4 # 2-80, Popayán, Cauca</p><p>Coordinación Académica de Programas Especiales – SENA Regional Cauca.</p><a class="enlace" href="https://www.google.com/maps/search/?api=1&amp;query=Calle%204%20%23%202-80%2C%20Popay%C3%A1n%2C%20Cauca" target="_blank" rel="noopener noreferrer">Ver en el mapa →</a></div></article>
+    </div>
+    <div class="bloque">
+      <h3 class="sub-titulo">Redes sociales</h3>
+      <a class="ficha red" href="https://www.facebook.com/ProgramasEspecialesRegionalCauca" target="_blank" rel="noopener noreferrer"><span class="icono"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 8H17V4.5h-2.800C11.600 4.5 10 6.200 10 8.800V11H7.5v3.5H10V21h3.5v-6.5H16.300L17 11h-3.5V9c0-.7.300-1 1-1z" fill="#FCD116" stroke="none"/></svg></span><div><h4>Facebook</h4><p>ProgramasEspecialesRegionalCauca</p></div><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="ficha red" href="https://www.instagram.com/programasespecialescauca/" target="_blank" rel="noopener noreferrer"><span class="icono"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".9" fill="#FCD116"/></svg></span><div><h4>Instagram</h4><p>@programasespecialescauca</p></div><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="ficha red" href="https://www.tiktok.com/@regionalcauca" target="_blank" rel="noopener noreferrer"><span class="icono"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FCD116" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.600 2 4.300 4.800 4.600"/></svg></span><div><h4>TikTok</h4><p>@regionalcauca</p></div><span class="ir" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+  </div>
+  <footer class="pie-info">
+    <p class="pie-msg"><b>¿Ya sabes qué quieres aprender?</b> Elige tu destino y activa tu pasaporte.</p>
+    <a href="#destinos" data-ir="2" class="btn-principal"><span>ELEGIR MI DESTINO</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </footer>
+</section>
+
+<!-- =================== VENTANA 5: PREGUNTAS FRECUENTES =================== -->
+<section id="pantalla-5" class="pantalla info" aria-label="Preguntas frecuentes" aria-hidden="true" inert>
+  <div class="banda-bandera" aria-hidden="true"></div>
+  <div class="cabeza-2">
+    <h2 class="titulo-lineas"><span>Preguntas frecuentes</span></h2>
+  </div>
+
+  <div class="faq">
+    <div class="faq-col">
+    <details class="pregunta" name="faq" open><summary><span class="n">1</span><span class="q">¿Esta formación tiene algún costo?</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="resp"><p>No. Todos los procesos de formación complementaria virtual del SENA son 100 % gratuitos. Nadie debe cobrarte por el formulario, la inscripción ni el acompañamiento.</p></div></details>
+    <details class="pregunta" name="faq"><summary><span class="n">2</span><span class="q">¿Esto es un solo curso o varios?</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="resp"><p>No es un curso suelto. Es una ruta completa organizada por etapas (Nodos de Conocimiento) dentro del área que elijas, para que avances paso a paso hasta dominar el tema.</p></div></details>
+    <details class="pregunta" name="faq"><summary><span class="n">3</span><span class="q">¿Necesito tener experiencia previa o saber mucho antes de empezar?</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="resp"><p>No. Precisamente para eso es el check-in (formulario inicial): nos permite conocer tu punto de partida actual y ubicarte en el nivel adecuado, tanto si arrancas desde cero como si ya tienes algo de práctica.</p></div></details>
+    <details class="pregunta" name="faq"><summary><span class="n">4</span><span class="q">¿Cómo son las clases y qué necesito para estudiar?</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="resp"><p>Es formación virtual, lo que te permite organizar tus tiempos desde donde estés. Solo necesitas acceso a internet, un computador o celular con buena conexión y disposición para avanzar en cada etapa con la guía de tu instructor.</p></div></details>
+    </div>
+    <div class="faq-col">
+    <details class="pregunta" name="faq"><summary><span class="n">5</span><span class="q">¿Puedo elegir más de un Destino (área de conocimiento)?</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="resp"><p>Sí. La recomendación es elegir primero el Destino que más necesitas hoy en tu trabajo, negocio o proyecto personal, para que puedas enfocarte y dominar esa ruta. Una vez avances, podrás explorar otras áreas.</p></div></details>
+    <details class="pregunta" name="faq"><summary><span class="n">6</span><span class="q">¿Qué pasa después de llenar el formulario de perfilamiento?</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="resp"><p>Quedas registrado en el área que seleccionaste. En el mes de enero, los instructores se pondrán en contacto contigo a través de los medios que suministraste (correo electrónico o teléfono/WhatsApp) para darte la bienvenida e iniciar el proceso formativo.</p></div></details>
+    <details class="pregunta" name="faq"><summary><span class="n">7</span><span class="q">¿Entregan certificado?</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="resp"><p>Sí. A medida que vas superando y aprobando cada etapa de tu ruta dentro de la formación complementaria del SENA, obtienes tus certificaciones oficiales correspondientes.</p></div></details>
+    </div>
+  </div>
+  <footer class="pie-info">
+    <p class="pie-msg"><b>¿Aún tienes dudas?</b> Escríbenos o visítanos: te orientamos paso a paso.</p>
+    <a href="#contactos" data-ir="4" class="btn-principal"><span>IR A CONTACTOS</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </footer>
+</section>
+</main>
+
+<!-- Sub-ventana al elegir una familia -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-fondo" data-cerrar></div>
+  <div class="modal-caja" role="dialog" aria-modal="true" aria-labelledby="m-titulo" tabindex="-1">
+    <button type="button" class="m-cerrar" data-cerrar aria-label="Cerrar">&times;</button>
+    <span class="sello redondo rojo m-sello" data-t1="DESTINO ELEGIDO · SENA" data-t2="DESTINO" aria-hidden="true"></span>
+    <span class="icono" id="m-icono" aria-hidden="true"></span>
+    <p class="m-sup">¡BUEN VIAJE!</p>
+    <h3 id="m-titulo">Elegiste el destino<b id="m-familia">CONTABILIDAD Y FINANZAS</b></h3>
+    <p class="m-texto">Activa tu pasaporte y completa tu perfilamiento en <b>Microsoft Forms</b> para ubicar en qué Nodo debes iniciar tu viaje según tu momento actual.</p>
+    <a id="m-ir" class="btn-principal" href="#" target="_blank" rel="noopener noreferrer"><span>ACTIVAR MI PASAPORTE</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="m-nota">Ir a inscripción · Te toma menos de 2 minutos y define tu punto de partida.</p>
+    <button type="button" class="m-otro" data-cerrar>← Elegir otro destino</button>
+  </div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
